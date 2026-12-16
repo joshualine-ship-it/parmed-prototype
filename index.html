@@ -1238,13 +1238,14 @@ main .order-submitted-page>.page-title{margin-bottom:16px}
 .windows-taskbar button:hover{background:#ffffffb3;border-color:#fff}.windows-taskbar button[aria-pressed=true]{background:#fff9}
 .windows-taskbar .running:after{content:"";position:absolute;bottom:1px;width:6px;height:3px;border-radius:3px;background:#899199}.windows-taskbar .running[aria-pressed=true]:after{width:18px;background:#0078d4}
 .windows-taskbar button[data-desktop="outlook"]:disabled{opacity:1;cursor:default}.windows-taskbar button[data-desktop="outlook"]:disabled:hover{background:transparent;border-color:transparent}
+.windows-taskbar button[data-unread="true"]:before{content:"";position:absolute;right:2px;top:2px;width:9px;height:9px;border-radius:50%;background:#0078d4;border:2px solid #edf3fb}
 .windows-taskbar svg{width:27px;height:27px}.taskbar-search{display:flex;align-items:center;gap:10px;width:150px;height:32px;padding:0 12px;background:#fff9;border:1px solid #d5dce4;border-radius:18px;font-size:13px;color:#5b6169}.taskbar-search svg{width:16px;height:16px}
 .taskbar-tray{position:absolute;right:18px;display:flex;align-items:center;gap:14px;font-size:12px}.taskbar-clock{text-align:right;line-height:17px}.taskbar-weather{position:absolute;left:18px;display:flex;align-items:center;gap:9px;font-size:12px}.taskbar-weather span:first-child{font-size:23px}.outlook-badge{position:absolute;right:2px;top:2px;width:9px;height:9px;border-radius:50%;background:#0078d4;border:2px solid #edf3fb}
 .outlook-window{position:fixed;z-index:9000;inset:0 0 48px;background:#f5f5f5;display:flex;flex-direction:column;font-size:14px}.outlook-window[hidden]{display:none}body:has(.outlook-window:not([hidden])){overflow:hidden}
 .outlook-titlebar{display:flex;align-items:center;gap:12px;height:48px;flex-shrink:0;background:#edf3fc;padding-left:18px}.outlook-titlebar>svg{width:24px;height:24px}.outlook-titlebar strong{font-size:14px;font-weight:600}.outlook-search{margin-left:30px;background:#fff9;border-radius:5px;padding:8px 16px;width:min(450px,35vw);color:#5c6570;font-size:13px}.outlook-window-controls{display:flex;margin-left:auto;height:100%}.outlook-window-controls button{border:0;border-radius:0;background:transparent;padding:0;width:46px;font-family:"Segoe UI",sans-serif}.outlook-window-controls button:last-child:hover{background:#c42b1c;color:white}
 .outlook-ribbon{height:46px;display:flex;align-items:center;gap:28px;padding:0 24px;border-bottom:1px solid #ddd;background:#fff;flex-shrink:0}.outlook-ribbon strong{color:#0f6cbd;border-bottom:3px solid #0f6cbd;height:100%;display:flex;align-items:center}.outlook-ribbon span{color:#666}.outlook-ribbon .outlook-new{background:#0f6cbd;color:#fff;border-radius:4px;padding:7px 14px}
 .outlook-workspace{display:grid;grid-template-columns:54px 190px 290px minmax(0,1fr);flex:1;min-height:0}.outlook-rail{background:#ebebeb;display:flex;align-items:center;flex-direction:column;gap:25px;padding-top:20px;font-size:20px;color:#0f6cbd}.outlook-folders{padding:24px 12px;background:#f3f3f3;border-right:1px solid #ddd}.outlook-folders strong{display:block;margin:0 8px 20px}.outlook-folders div{padding:10px 12px;margin:3px 0;border-radius:4px}.outlook-folders .selected{background:#cfe4fa;color:#0f548c;font-weight:600}.outlook-folders small{float:right}.outlook-message-list{background:#fff;border-right:1px solid #ddd;overflow:auto}.outlook-list-heading{padding:20px;font-size:17px;font-weight:600;border-bottom:1px solid #ddd}.outlook-list-tabs{padding:12px 20px;display:flex;gap:24px;color:#666}.outlook-list-tabs strong{color:#0f6cbd;border-bottom:2px solid #0f6cbd;padding-bottom:6px}.outlook-message-item{border:0;border-radius:0;width:100%;padding:18px;text-align:left;background:#e5f1fc;box-shadow:inset 3px 0 #0f6cbd;display:block;font-size:13px}.outlook-message-item strong,.outlook-message-item span{display:block;margin-bottom:6px}.outlook-message-item strong{font-size:14px}.outlook-message-item small{color:#616161}.outlook-message-date{padding:14px 20px;color:#666;font-size:12px}
-.outlook-reading{display:flex;flex-direction:column;min-width:0;min-height:0;background:#fff}.outlook-message-header{padding:20px 28px;border-bottom:1px solid #e5e5e5;flex-shrink:0}.outlook-message-header h1{font:600 22px/1.3 "Segoe UI",Arial,sans-serif;margin:0 0 18px}.outlook-sender{display:flex;gap:12px;align-items:center}.outlook-avatar{display:grid;place-items:center;background:#e9dff4;color:#5c2d91;border-radius:50%;width:38px;height:38px;font-weight:600;flex-shrink:0}.outlook-sender p{margin:0;line-height:1.5;font-size:13px}.outlook-sender small{color:#666}.outlook-message-scroll{overflow:auto;flex:1;min-height:0;padding:28px;background:#fafafa;overscroll-behavior:contain}.outlook-message-scroll:focus-visible{outline-offset:-3px}.outlook-message-scroll .approval-email-message{max-width:720px;margin:0 auto;box-shadow:0 1px 6px #0001;background:white}.outlook-message-scroll .approval-email-toolbar{display:none}.outlook-message-scroll .email{margin:0 auto;background:#fff;max-width:720px}.outlook-message-scroll article[data-email-action="view-cart"],.outlook-message-scroll article[data-email-action="view-cart"] *{cursor:pointer}.outlook-message-scroll article[data-email-action="view-cart"]:focus-visible{outline:2px solid #0f6cbd;outline-offset:3px}
+.outlook-reading{display:flex;flex-direction:column;min-width:0;min-height:0;background:#fff}.outlook-message-header{padding:20px 28px;border-bottom:1px solid #e5e5e5;flex-shrink:0}.outlook-message-header h1{font:600 22px/1.3 "Segoe UI",Arial,sans-serif;margin:0 0 18px}.outlook-sender{display:flex;gap:12px;align-items:center}.outlook-avatar{display:grid;place-items:center;background:#e9dff4;color:#5c2d91;border-radius:50%;width:38px;height:38px;font-weight:600;flex-shrink:0}.outlook-sender p{margin:0;line-height:1.5;font-size:13px}.outlook-sender small{color:#666}.outlook-message-scroll{overflow:auto;flex:1;min-height:0;padding:28px;background:#fafafa;overscroll-behavior:contain}.outlook-message-scroll:focus-visible{outline-offset:-3px}.outlook-message-scroll .approval-email-message{max-width:720px;margin:0 auto;box-shadow:0 1px 6px #0001;background:white}.outlook-message-scroll .approval-email-toolbar{display:none}.outlook-message-scroll .email{margin:0 auto;background:#fff;max-width:720px}
 
 #application[inert]{pointer-events:none}
 @media(max-width:1050px){.outlook-workspace{grid-template-columns:48px 150px 220px minmax(0,1fr)}.outlook-message-scroll{padding:16px}.outlook-message-header{padding:16px}.outlook-folders{padding-inline:6px}}
@@ -1856,44 +1857,53 @@ function getDesktop() {
     if (visible) { previousFocus = document.activeElement; root.querySelector('h1').focus(); }
     else if (previousFocus?.isConnected) previousFocus.focus();
   }
-  function show() { if (root.querySelector('[data-desktop="outlook"]').disabled) return; if (message) setVisible(true); else opener?.(); }
+  function show() {
+    const outlookButton = root.querySelector('[data-desktop="outlook"]');
+    if (outlookButton.disabled) return;
+    if (message) { message.read = true; outlookButton.removeAttribute('data-unread'); setVisible(true); }
+    else opener?.();
+  }
   root.addEventListener('click', event => {
     const action = event.target.closest('[data-desktop]')?.dataset.desktop;
     if (action === 'outlook' || action === 'read') show();
-    if (action === 'browser' || action === 'minimize') setVisible(false);
-    const emailAction = event.target.closest('[data-email-action]')?.dataset.emailAction;
-    if (emailAction === 'close') setVisible(false);
-    if (emailAction === 'view-cart') { const onReturn = message?.onReturn; setVisible(false); if (message && !message.completed) { message.completed = true; onReturn?.(); } else opener?.(true); }
+    if (action === 'minimize') setVisible(false);
+    if (action === 'browser') {
+      setVisible(false);
+      if (message?.read && !message.completed) {
+        message.completed = true;
+        message.onReturn?.();
+      }
+    }
   });
   root.addEventListener('keydown', event => {
     if (event.key === 'Escape' && !windowEl.hidden) { event.preventDefault(); setVisible(false); }
-    if (['Enter',' '].includes(event.key) && event.target.matches?.('article[data-email-action="view-cart"]')) { event.preventDefault(); event.target.click(); }
   });
   function clock() { const now = new Date(); root.querySelector('time').innerHTML = now.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}) + '<br>' + now.toLocaleDateString('en-US'); }
   clock(); setInterval(clock, 30000);
   instance = {
     setOpener(fn) { opener = fn; },
-    openMessage({markup, subject, onReturn}) {
+    openMessage({markup, subject, onReturn, activate = false}) {
       if (markup.includes('Counteroffer received email')) counterofferDelivered = true;
       if (!counterofferDelivered) return;
-      message = {onReturn, completed:false};
+      message = {onReturn, completed:false, read:false};
       const outlookButton = root.querySelector('[data-desktop="outlook"]');
       outlookButton.disabled = false;
       outlookButton.classList.add('running');
       outlookButton.setAttribute('aria-label', 'Microsoft Outlook');
-      outlookButton.title = 'Microsoft Outlook';
+      outlookButton.title = 'Microsoft Outlook — new email';
+      outlookButton.setAttribute('data-unread', 'true');
       root.querySelector('h1').textContent = subject;
       root.querySelector('.outlook-list-subject').textContent = subject;
-      scroller.innerHTML = markup;
-      scroller.querySelectorAll('[data-email-action="view-cart"]').forEach(button => { button.title = 'Return to Vantus HQ'; });
-      scroller.querySelectorAll('[data-action="cart"]').forEach(button => { button.dataset.emailAction = 'view-cart'; });
-      scroller.scrollTop = 0; setVisible(true);
+      scroller.innerHTML = markup.replaceAll('data-email-action="view-cart"', '');
+      scroller.scrollTop = 0;
+      if (activate) show();
     },
     minimize() { setVisible(false); },
     reset() {
       counterofferDelivered = false; message = null; scroller.innerHTML = ''; setVisible(false);
       const outlookButton = root.querySelector('[data-desktop="outlook"]');
       outlookButton.disabled = true;
+      outlookButton.removeAttribute('data-unread');
       outlookButton.classList.add('running');
       outlookButton.setAttribute('aria-label', 'Microsoft Outlook — no email received');
       outlookButton.title = 'Outlook will be available when the counteroffer email arrives';
@@ -1923,7 +1933,7 @@ function createApprovalEmail(dialog, onViewCart, onClose, markup = approvalEmail
 }
 
 function counterEmailMarkup(state) {
-  const message = approvalEmailMarkup(state).replace('aria-label="Price negotiation approved email"','aria-label="Counteroffer received email. Open cart in Vantus HQ" role="link" tabindex="0" data-email-action="view-cart" title="Click to return to Vantus HQ"');
+  const message = approvalEmailMarkup(state).replace('aria-label="Price negotiation approved email"','aria-label="Counteroffer received email"');
   const body = `<div class="approval-email-body"><h3>Pricing ready for review</h3><p class="approval-email-order">Order &quot;${esc(state.cartId)}&quot;</p><p>Hello,</p><p>Your price negotiation request for order ${esc(state.cartId)} has been reviewed. One or more items received a counter price and require your attention.</p><p>Log in to Vantus<sup>™</sup> HQ to review the countered items. Then submit your cart to continue processing your order.</p><p>Review and submit your cart as soon as possible. Inventory is not reserved, and product availability may change.</p><p class="approval-email-help"><strong>Need help?</strong> Contact Customer Service at 1-800-926-3161.</p></div>`;
   return message.replace('id="approval-email-title"','id="counter-email-title"').replace(/<div class="approval-email-body">[\s\S]*?<footer class="approval-email-footer">/, body + '<footer class="approval-email-footer">');
 }
@@ -1959,7 +1969,7 @@ return { pricingResponsePatch, pricingResponseLayer };
 },
 "approval-flow.js": async function(__load) {
 // Shared by the development app and the standalone researcher handoff.
-function createApprovalFlow({ getState, isBusy, itemsFor, responseFor, openEmail, applyReady, schedule = setTimeout, cancel = clearTimeout, delay = 6000 }) {
+function createApprovalFlow({ getState, isBusy, itemsFor, responseFor, openEmail, applyReady, schedule = setTimeout, cancel = clearTimeout, delay = 1500 }) {
   let timer = null;
   let pendingKey = '';
   let response = null;
