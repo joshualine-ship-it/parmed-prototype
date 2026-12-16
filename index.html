@@ -1237,6 +1237,7 @@ main .order-submitted-page>.page-title{margin-bottom:16px}
 .windows-taskbar button{position:relative;display:grid;place-items:center;width:42px;height:40px;border:1px solid transparent;background:transparent;border-radius:4px;padding:6px}
 .windows-taskbar button:hover{background:#ffffffb3;border-color:#fff}.windows-taskbar button[aria-pressed=true]{background:#fff9}
 .windows-taskbar .running:after{content:"";position:absolute;bottom:1px;width:6px;height:3px;border-radius:3px;background:#899199}.windows-taskbar .running[aria-pressed=true]:after{width:18px;background:#0078d4}
+.windows-taskbar button[data-desktop="outlook"]:disabled{opacity:1;cursor:default}.windows-taskbar button[data-desktop="outlook"]:disabled:hover{background:transparent;border-color:transparent}
 .windows-taskbar svg{width:27px;height:27px}.taskbar-search{display:flex;align-items:center;gap:10px;width:150px;height:32px;padding:0 12px;background:#fff9;border:1px solid #d5dce4;border-radius:18px;font-size:13px;color:#5b6169}.taskbar-search svg{width:16px;height:16px}
 .taskbar-tray{position:absolute;right:18px;display:flex;align-items:center;gap:14px;font-size:12px}.taskbar-clock{text-align:right;line-height:17px}.taskbar-weather{position:absolute;left:18px;display:flex;align-items:center;gap:9px;font-size:12px}.taskbar-weather span:first-child{font-size:23px}.outlook-badge{position:absolute;right:2px;top:2px;width:9px;height:9px;border-radius:50%;background:#0078d4;border:2px solid #edf3fb}
 .outlook-window{position:fixed;z-index:9000;inset:0 0 48px;background:#f5f5f5;display:flex;flex-direction:column;font-size:14px}.outlook-window[hidden]{display:none}body:has(.outlook-window:not([hidden])){overflow:hidden}
@@ -1843,10 +1844,10 @@ function getDesktop() {
   const browserIcon = '<svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="edge-fill" x2="1" y2="1"><stop stop-color="#13b7ca"/><stop offset="1" stop-color="#0875d1"/></linearGradient></defs><path d="M29 20c-3 11-24 12-27-1C-1 5 17-4 26 6c4 4 4 10 1 13-3 3-11 3-14 0 7 2 12-3 8-7-5-5-13-1-12 5 1 7 13 9 20 3" fill="url(#edge-fill)"/><path d="M29 20c-7 5-19 4-20-3-3 7 4 13 12 11 4-1 7-4 8-8" fill="#0868bd"/></svg>';
   const startIcon = '<svg viewBox="0 0 28 28" aria-hidden="true"><path fill="#0078d4" d="M1 1h12v12H1zm14 0h12v12H15zM1 15h12v12H1zm14 0h12v12H15z"/></svg>';
   const root = document.createElement('div'); root.id = 'desktop-shell';
-  root.innerHTML = `<section class="outlook-window" aria-label="Microsoft Outlook" hidden><header class="outlook-titlebar">${outlookIcon}<strong>Outlook</strong><div class="outlook-search">⌕ &nbsp; Search</div><div class="outlook-window-controls"><button data-desktop="minimize" aria-label="Minimize Outlook">—</button><button data-desktop="maximize" aria-label="Maximize Outlook" disabled>□</button><button data-desktop="minimize" aria-label="Close Outlook window">✕</button></div></header><div class="outlook-ribbon"><span>File</span><strong>Home</strong><span>View</span><span>Help</span><span class="outlook-new">✉ &nbsp; New mail</span></div><div class="outlook-workspace"><aside class="outlook-rail" aria-label="Outlook apps"><span title="Mail">✉</span><span title="Calendar">▦</span><span title="People">♙</span></aside><aside class="outlook-folders"><strong>Favorites</strong><div class="selected">Inbox <small>1</small></div><div>Sent Items</div><div>Drafts</div><div>Deleted Items</div><br><strong>Pharmacy buyer</strong><div class="selected">Inbox</div><div>Junk Email</div><div>Archive</div></aside><aside class="outlook-message-list"><div class="outlook-list-heading">Inbox</div><div class="outlook-list-tabs"><strong>Focused</strong><span>Other</span></div><div class="outlook-message-date">Today</div><button class="outlook-message-item" data-desktop="read"><strong>Cardinal Health</strong><span class="outlook-list-subject"></span><small>Pricing updates for your Vantus HQ cart</small></button></aside><section class="outlook-reading"><header class="outlook-message-header"><h1 tabindex="-1"></h1><div class="outlook-sender"><span class="outlook-avatar">CH</span><p><strong>Cardinal Health</strong> &lt;notifications@cardinalhealth.com&gt;<br><small>To: Pharmacy buyer</small></p></div></header><div class="outlook-message-scroll" tabindex="0" role="region" aria-label="Email message"></div></section></div></section><nav class="windows-taskbar" aria-label="Windows 11 taskbar"><div class="taskbar-weather"><span>☀</span><span>72°F<br>Sunny</span></div><button aria-label="Windows Start" title="Start" disabled>${startIcon}</button><div class="taskbar-search">⌕ <span>Search</span></div><button class="running" data-desktop="browser" aria-label="Vantus HQ in Microsoft Edge" title="Vantus HQ — Microsoft Edge" aria-pressed="true">${browserIcon}</button><button class="running" data-desktop="outlook" aria-label="Microsoft Outlook" title="Microsoft Outlook" aria-pressed="false">${outlookIcon}</button><div class="taskbar-tray"><span aria-hidden="true">⌃ &nbsp; ENG &nbsp; ◔ &nbsp; ◖))</span><time class="taskbar-clock"></time></div></nav>`;
+  root.innerHTML = `<section class="outlook-window" aria-label="Microsoft Outlook" hidden><header class="outlook-titlebar">${outlookIcon}<strong>Outlook</strong><div class="outlook-search">⌕ &nbsp; Search</div><div class="outlook-window-controls"><button data-desktop="minimize" aria-label="Minimize Outlook">—</button><button data-desktop="maximize" aria-label="Maximize Outlook" disabled>□</button><button data-desktop="minimize" aria-label="Close Outlook window">✕</button></div></header><div class="outlook-ribbon"><span>File</span><strong>Home</strong><span>View</span><span>Help</span><span class="outlook-new">✉ &nbsp; New mail</span></div><div class="outlook-workspace"><aside class="outlook-rail" aria-label="Outlook apps"><span title="Mail">✉</span><span title="Calendar">▦</span><span title="People">♙</span></aside><aside class="outlook-folders"><strong>Favorites</strong><div class="selected">Inbox <small>1</small></div><div>Sent Items</div><div>Drafts</div><div>Deleted Items</div><br><strong>Pharmacy buyer</strong><div class="selected">Inbox</div><div>Junk Email</div><div>Archive</div></aside><aside class="outlook-message-list"><div class="outlook-list-heading">Inbox</div><div class="outlook-list-tabs"><strong>Focused</strong><span>Other</span></div><div class="outlook-message-date">Today</div><button class="outlook-message-item" data-desktop="read"><strong>Cardinal Health</strong><span class="outlook-list-subject"></span><small>Pricing updates for your Vantus HQ cart</small></button></aside><section class="outlook-reading"><header class="outlook-message-header"><h1 tabindex="-1"></h1><div class="outlook-sender"><span class="outlook-avatar">CH</span><p><strong>Cardinal Health</strong> &lt;notifications@cardinalhealth.com&gt;<br><small>To: Pharmacy buyer</small></p></div></header><div class="outlook-message-scroll" tabindex="0" role="region" aria-label="Email message"></div></section></div></section><nav class="windows-taskbar" aria-label="Windows 11 taskbar"><div class="taskbar-weather"><span>☀</span><span>72°F<br>Sunny</span></div><button aria-label="Windows Start" title="Start" disabled>${startIcon}</button><div class="taskbar-search">⌕ <span>Search</span></div><button class="running" data-desktop="browser" aria-label="Vantus HQ in Microsoft Edge" title="Vantus HQ — Microsoft Edge" aria-pressed="true">${browserIcon}</button><button class="running" data-desktop="outlook" aria-label="Microsoft Outlook — no email received" title="Outlook will be available when the counteroffer email arrives" aria-pressed="false" disabled>${outlookIcon}</button><div class="taskbar-tray"><span aria-hidden="true">⌃ &nbsp; ENG &nbsp; ◔ &nbsp; ◖))</span><time class="taskbar-clock"></time></div></nav>`;
   document.body.append(root);
   const windowEl = root.querySelector('.outlook-window'), scroller = root.querySelector('.outlook-message-scroll');
-  let message, opener, previousFocus;
+  let message, opener, previousFocus, counterofferDelivered = false;
   function setVisible(visible) {
     windowEl.hidden = !visible;
     document.querySelector('#application').inert = visible;
@@ -1855,7 +1856,7 @@ function getDesktop() {
     if (visible) { previousFocus = document.activeElement; root.querySelector('h1').focus(); }
     else if (previousFocus?.isConnected) previousFocus.focus();
   }
-  function show() { if (message) setVisible(true); else opener?.(); }
+  function show() { if (root.querySelector('[data-desktop="outlook"]').disabled) return; if (message) setVisible(true); else opener?.(); }
   root.addEventListener('click', event => {
     const action = event.target.closest('[data-desktop]')?.dataset.desktop;
     if (action === 'outlook' || action === 'read') show();
@@ -1873,7 +1874,14 @@ function getDesktop() {
   instance = {
     setOpener(fn) { opener = fn; },
     openMessage({markup, subject, onReturn}) {
+      if (markup.includes('Counteroffer received email')) counterofferDelivered = true;
+      if (!counterofferDelivered) return;
       message = {onReturn, completed:false};
+      const outlookButton = root.querySelector('[data-desktop="outlook"]');
+      outlookButton.disabled = false;
+      outlookButton.classList.add('running');
+      outlookButton.setAttribute('aria-label', 'Microsoft Outlook');
+      outlookButton.title = 'Microsoft Outlook';
       root.querySelector('h1').textContent = subject;
       root.querySelector('.outlook-list-subject').textContent = subject;
       scroller.innerHTML = markup;
@@ -1882,7 +1890,14 @@ function getDesktop() {
       scroller.scrollTop = 0; setVisible(true);
     },
     minimize() { setVisible(false); },
-    reset() { message = null; scroller.innerHTML = ''; setVisible(false); }
+    reset() {
+      counterofferDelivered = false; message = null; scroller.innerHTML = ''; setVisible(false);
+      const outlookButton = root.querySelector('[data-desktop="outlook"]');
+      outlookButton.disabled = true;
+      outlookButton.classList.add('running');
+      outlookButton.setAttribute('aria-label', 'Microsoft Outlook — no email received');
+      outlookButton.title = 'Outlook will be available when the counteroffer email arrives';
+    }
   };
   return instance;
 }
